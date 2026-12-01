@@ -56,4 +56,4 @@ Run: `python ingest.py` once, then `streamlit run app.py`.
 - I learned that the retriever's job is to find the chunks that best match the question, and that the final answer depends on both the retriever and the LLM.
 
 ## AI Use Declaration (this lab)
-I followed the lab sheet. I used Claude to explain the RAG steps, to give me the code for `ingest.py`, `rag_pipeline.py` and `app.py` (I pasted and ran it myself), to help with debugging, and to check and format this README. ✏️ CONFIRM: if you also used another AI tool (for example Gemini) for any wording here, add one sentence saying so, then delete this line. I ran all the tests and took all the screenshots myself.
+I followed the lab sheet. I used Claude to explain the RAG steps, to give me the code for `ingest.py`, `rag_pipeline.py` and `app.py` (I pasted and ran it myself), to help with debugging, and to check and format this README. 
