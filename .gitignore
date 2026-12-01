@@ -4,3 +4,7 @@ rag_env/
 .env
 chroma_db/
 *.safetensors
+rag_env/
+chroma_db/
+data/
+__pycache__/
