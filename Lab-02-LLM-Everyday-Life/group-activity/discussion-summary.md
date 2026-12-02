@@ -1,15 +1,13 @@
 # Lab 2 - Discussion Summary
 
-## How we used the LLM as a product-development partner
-- LLM used: ✏️ WRITE (which one, for example ChatGPT, Gemini or Claude)
-- What we asked it to do: ✏️ WRITE 2-3 lines (for example: brainstorm product ideas, compare options, write feature lists, help with the mockup text, shape the pitch).
-- What we kept, changed or rejected from its suggestions: ✏️ WRITE 2-3 lines (one example is enough).
+## The activity
+The lab sheet asked each group to use an LLM as a product-development partner to create a product for an everyday student challenge, with a product concept, name, key features, target user and a visual prototype, and to present it in 2-3 minutes. Our group (Group 4) worked on "The Dehydrated Student" challenge.
 
-## How the group decided on Sipwise
-✏️ WRITE 2-3 lines: what other ideas the group considered and why the timetable-aware cap and app was chosen.
+## Result
+The group developed **Sipwise**, a timetable-aware hydration app with an ESP32 smart bottle cap. The problem, target user, features, how the LLM is used inside the product and the hardware are described in [`activity-outcomes.md`](activity-outcomes.md), and the full pitch is in `Sipwise___Group_4_Pitch.pdf`.
 
-## What I learned
-✏️ WRITE 2-3 lines in your own words (for example: what the LLM did well, where it needed correcting, how this connects to the module).
+## Connection to the module
+In the product, the LLM reads a timetable from a photo or PDF, updates the plan from plain-language changes, and writes the notifications and estimates the amount for manual drink entries. This is the same kind of tool use and document understanding that the module covers in the RAG and agent labs.
 
 ## AI Use Declaration (this lab)
-This activity was designed around using an LLM as a product-development partner. ✏️ WRITE the true version (which LLM, and that the group made the final decisions).
+This was a group activity in which an LLM was used as a product-development partner, as the lab sheet required. I used Claude only to help format these markdown files from the group's pitch.
