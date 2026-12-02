@@ -13,7 +13,7 @@ Code: [`agent_app/`](agent_app/). Libraries: `langchain-core`, `langchain-ollama
 2. **Exercise - `agent_tools.py`:** six tools (calculator, date and time, Notepad, file search, file creation, system information), tested with the six queries from the lab sheet (`python agent_tools.py --test`).
 3. **Part B - `agent_memory.py`:** an SQLite database (`agent_memory.db`) stores the statements the user makes, and a `memory_search` tool looks up the stored text by keyword (`LIKE`). Statements are stored, questions are not.
 4. **Part C - `agent_rag.py`:** a `rag_search` tool searches the Chroma vector store built in Lab 5 and returns the top 4 passages with their source and page. The agent has three tools: calculator, memory search and RAG search.
-5. **Not attempted:** Part D (Google Calendar tools) and Part E (n8n with Docker), because of time. ✏️ CONFIRM this is true for you (or write what you did), then delete this marker.
+5. **Not attempted:** Part D (Google Calendar tools) and Part E (n8n with Docker), because of time.
 6. **Paths:** the lab sheet uses `D:\MSC AI`, which does not exist on my laptop, so I used my Downloads folder and `Documents\agent_test` instead.
 
 ## Results and Evidence
@@ -46,4 +46,4 @@ Code: [`agent_app/`](agent_app/). Libraries: `langchain-core`, `langchain-ollama
 - I learned how memory (SQLite) and RAG (Chroma) can be added as tools to make an agent more useful.
 
 ## AI Use Declaration (this lab)
-I used Claude to explain the agent and tool-calling ideas, to give me the code for `agent_calc.py`, `agent_tools.py`, `agent_memory.py` and `agent_rag.py` (I pasted and ran it myself), to help with debugging, and to check and format this README. ✏️ CONFIRM: if you used another AI tool (for example Gemini or DeepSeek) for any code or wording in this lab, add one sentence saying so, then delete this marker. I ran all the tests and took all the screenshots myself.
+I used Claude to explain the agent and tool-calling ideas, to give me the code for `agent_calc.py`, `agent_tools.py`, `agent_memory.py` and `agent_rag.py` (I pasted and ran it myself), to help with debugging, and to check and format this README. I ran all the tests and took all the screenshots myself.
