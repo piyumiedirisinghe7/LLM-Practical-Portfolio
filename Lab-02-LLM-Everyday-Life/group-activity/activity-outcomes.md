@@ -2,7 +2,7 @@
 
 **Challenge (Group 4 - The Dehydrated Student):** students can spend hours in lectures, labs and study sessions without drinking water and only drink when they feel thirsty. The task was to design a product that helps students keep a better drinking habit, using an LLM as a product-development partner.
 
-Group pitch: [`Sipwise___Group_4_Pitch.pdf`](Sipwise___Group_4_Pitch.pdf) (13 slides). Mockup: "Sipwise - Hydration Mockup" in Figma (link in the last slides).
+Group pitch: [`Sipwise-Group-4-Pitch.pdf`](Sipwise-Group-4-Pitch.pdf) (13 slides). Mockup: "Sipwise - Hydration Mockup" in Figma (link in the last slides).
 
 ## Product concept
 **Sipwise** - "Drink water on your class schedule, not when you're already thirsty." An app and a smart bottle cap that work together and time reminders around the student's timetable.
